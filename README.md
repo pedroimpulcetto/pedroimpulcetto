@@ -13,6 +13,8 @@
 :computer: Software Engineer
 
 :rocket: Building full-stack platforms, developer-facing tools, and distributed systems for global companies. Strong across TypeScript/React, Python/Flask/FastAPI, AWS, PostgreSQL, observability, and automated testing. I’m especially effective at turning complex technical workflows like SDKs, APIs, compliance, search, payments, and onboarding into reliable product experiences.
+
+[Toptal Profile](https://www.toptal.com/developers/resume/pedro-impulcetto#aPOQen)
 <!-- :fire_engine: Como curiosidade, trabalhei por 8 anos e 3 meses no Corpo de Bombeiros do Estado de São Paulo. Recebi duas medalhas de honra e diversos elogios de meus pares e superiores. Me tornei a pessoa que sou com muitas qualidades e também defeitos.
 Larguei tudo para evoluir junto com a tecnologia e fazer parte dessa Revolução 4.0.
 -->
